@@ -1,0 +1,27 @@
+name: acondevicehomoinfer
+description: Active Circuitry On Device Homomorphic Inference Library - Zero-knowledge proof generators (Groth16, PLONK) and homomorphic inference for Flutter on Android
+version: 0.1.0
+homepage: https://github.com/activecircuitry/acondevicehomoinfer
+repository: https://github.com/activecircuitry/acondevicehomoinfer
+issue_tracker: https://github.com/activecircuitry/acondevicehomoinfer/issues
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.activecircuitry.acondevicehomoinfer
+        pluginClass: AcondevicehomoinferPlugin
